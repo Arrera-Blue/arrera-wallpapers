@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Arrera Black</name>
+    <filename>/usr/share/backgrounds/arrera/black.png</filename>
+    <options>zoom</options>
+    <pcolor>#000000</pcolor>
+    <scolor>#000000</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Blue</name>
+    <filename>/usr/share/backgrounds/arrera/blue.png</filename>
+    <options>zoom</options>
+    <pcolor>#1e3a8a</pcolor>
+    <scolor>#1e3a8a</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Green</name>
+    <filename>/usr/share/backgrounds/arrera/green.png</filename>
+    <options>zoom</options>
+    <pcolor>#15803d</pcolor>
+    <scolor>#15803d</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Orange</name>
+    <filename>/usr/share/backgrounds/arrera/orange.png</filename>
+    <options>zoom</options>
+    <pcolor>#c2410c</pcolor>
+    <scolor>#c2410c</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Pink</name>
+    <filename>/usr/share/backgrounds/arrera/pink.png</filename>
+    <options>zoom</options>
+    <pcolor>#be185d</pcolor>
+    <scolor>#be185d</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Purple</name>
+    <filename>/usr/share/backgrounds/arrera/purple.png</filename>
+    <options>zoom</options>
+    <pcolor>#6b21a8</pcolor>
+    <scolor>#6b21a8</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Red</name>
+    <filename>/usr/share/backgrounds/arrera/red.png</filename>
+    <options>zoom</options>
+    <pcolor>#b91c1c</pcolor>
+    <scolor>#b91c1c</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Slate</name>
+    <filename>/usr/share/backgrounds/arrera/slate.png</filename>
+    <options>zoom</options>
+    <pcolor>#334155</pcolor>
+    <scolor>#334155</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Turquoise</name>
+    <filename>/usr/share/backgrounds/arrera/turquoise.png</filename>
+    <options>zoom</options>
+    <pcolor>#0e7490</pcolor>
+    <scolor>#0e7490</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera White</name>
+    <filename>/usr/share/backgrounds/arrera/white.png</filename>
+    <options>zoom</options>
+    <pcolor>#ffffff</pcolor>
+    <scolor>#ffffff</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Yellow</name>
+    <filename>/usr/share/backgrounds/arrera/yellow.png</filename>
+    <options>zoom</options>
+    <pcolor>#a16207</pcolor>
+    <scolor>#a16207</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+</wallpapers>
