@@ -1,5 +1,5 @@
 Name:           arrera-wallpapers
-Version:        1.0.0
+Version:        2026.beta.1
 Release:        1%{?dist}
 Summary:        Fonds d'écran officiels pour Arrera Linux
 License:        CC-BY-SA-4.0

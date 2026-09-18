@@ -1,10 +1,11 @@
 #!/bin/bash
 set -e
 
-PACKAGE_NAME="arrera-wallpapers"
-VERSION="1.0.0"
-TARBALL_NAME="${PACKAGE_NAME}-${VERSION}"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SPEC_FILE="${ROOT_DIR}/arrera-wallpapers.spec"
+PACKAGE_NAME="$(rpmspec -q --queryformat '%{name}\n' "${SPEC_FILE}" 2>/dev/null | head -n1 || grep -E '^Name:' "${SPEC_FILE}" | awk '{print $2}')"
+VERSION="$(rpmspec -q --queryformat '%{version}\n' "${SPEC_FILE}" 2>/dev/null | head -n1 || grep -E '^Version:' "${SPEC_FILE}" | awk '{print $2}')"
+TARBALL_NAME="${PACKAGE_NAME}-${VERSION}"
 BUILD_DIR="${ROOT_DIR}/build_rpm"
 OUTPUT_DIR="${ROOT_DIR}/output"
 
