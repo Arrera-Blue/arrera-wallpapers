@@ -25,7 +25,7 @@ cp -r "${ROOT_DIR}/gnome-background-properties" "${TMP_ARCHIVE_DIR}/${TARBALL_NA
 cp "${ROOT_DIR}/LICENSE" "${TMP_ARCHIVE_DIR}/${TARBALL_NAME}/"
 cp "${ROOT_DIR}/arrera-wallpapers.spec" "${TMP_ARCHIVE_DIR}/${TARBALL_NAME}/"
 
-tar -czf "${BUILD_DIR}/SOURCES/${TARBALL_NAME}.tar.gz" -C "${TMP_ARCHIVE_DIR}" "${TARBALL_NAME}"
+tar --exclude='.DS_Store' -czf "${BUILD_DIR}/SOURCES/${TARBALL_NAME}.tar.gz" -C "${TMP_ARCHIVE_DIR}" "${TARBALL_NAME}"
 rm -rf "${TMP_ARCHIVE_DIR}"
 
 # Copie du spec file

@@ -89,4 +89,36 @@
     <scolor>#a16207</scolor>
     <shade_type>solid</shade_type>
   </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Boulogne-sur-Mer 1</name>
+    <filename>/usr/share/backgrounds/arrera/boulogne_sur_mer1.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#0b0f17</pcolor>
+    <scolor>#0b0f17</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Boulogne-sur-Mer 2</name>
+    <filename>/usr/share/backgrounds/arrera/boulogne_sur_mer2.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#1a1410</pcolor>
+    <scolor>#1a1410</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Boulogne-sur-Mer 3</name>
+    <filename>/usr/share/backgrounds/arrera/boulogne_sur_mer3.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#0b0f17</pcolor>
+    <scolor>#0b0f17</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Outreau 1</name>
+    <filename>/usr/share/backgrounds/arrera/outreau1.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#2b2d34</pcolor>
+    <scolor>#2b2d34</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
 </wallpapers>
