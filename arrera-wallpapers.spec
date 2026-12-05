@@ -1,6 +1,6 @@
 Name:           arrera-wallpapers
 Version:        2026.beta.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Fonds d'écran officiels pour Arrera Linux
 License:        CC-BY-SA-4.0
 BuildArch:      noarch
@@ -34,6 +34,9 @@ install -p -m 644 gnome-background-properties/*.xml %{buildroot}%{_datadir}/gnom
 %{_datadir}/gnome-background-properties/arrera-wallpapers.xml
 
 %changelog
+* Sat Dec 05 2026 Baptiste P <contact@arrera-linux.org> - 2026.beta.1-3
+- Ajout de 3 nouveaux fonds d'écran photographiques (Moon 1, 2 et 3)
+
 * Sun Nov 22 2026 Baptiste P <contact@arrera-linux.org> - 2026.beta.1-2
 - Ajout de 4 fonds d'écran photographiques (Boulogne-sur-Mer et Outreau)
 - Prise en charge des fonds d'écran au format JPEG

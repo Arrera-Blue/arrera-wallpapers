@@ -121,4 +121,28 @@
     <scolor>#2b2d34</scolor>
     <shade_type>solid</shade_type>
   </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Moon 1</name>
+    <filename>/usr/share/backgrounds/arrera/moon1.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#78786c</pcolor>
+    <scolor>#78786c</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Moon 2</name>
+    <filename>/usr/share/backgrounds/arrera/moon2.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#959681</pcolor>
+    <scolor>#959681</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Arrera Moon 3</name>
+    <filename>/usr/share/backgrounds/arrera/moon3.jpg</filename>
+    <options>zoom</options>
+    <pcolor>#606052</pcolor>
+    <scolor>#606052</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
 </wallpapers>
